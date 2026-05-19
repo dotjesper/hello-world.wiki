@@ -1,0 +1,4 @@
+# .gitattributes - Windows gecko wiki settings
+
+# Enforce LF line endings for all text files
+* text=auto eol=lf
